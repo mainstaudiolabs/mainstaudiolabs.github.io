@@ -1,6 +1,6 @@
 ---
 title: "Main St '64 V-Verb – Vibroverb Amp Plugin (1964 Fender Vibroverb AB763, Blackface 1x15, VST3 / AU)"
-description: "Main St '64 V-Verb models the 1964 blackface Fender Vibroverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6L6GC, a GZ34 rectifier and a 15\" speaker, plus the '64 Custom switches and a pedalboard with a compressor and two overdrives. VST3 and AU for Windows, macOS and Linux."
+description: "Main St '64 V-Verb models the 1964 blackface Fender Vibroverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6L6GC, a GZ34 rectifier and a 15\" speaker, plus the '64 Custom switches and a pedalboard with a compressor, two overdrives and a vibe. VST3 and AU for Windows, macOS and Linux."
 ---
 
 <!-- 03/11/2026: página del Main St '64 V-Verb (Vibroverb AB763), con la estructura de la del PR '64. Licencia en
@@ -38,7 +38,7 @@ Every stage of the circuit interacts and is solved in real time with Wave Digita
 - A **15" ceramic speaker** modelled as a reactive electrical load that interacts with the power tubes.
 - Our own impulse responses of that speaker in a 1×15 open-back combo cabinet: six microphones, each at four positions.
 - The two rear switches of the **'64 Custom** reissue: **CIRCUIT** (stock or the high-gain MOD) and **RECTIFIER** (tube or diodes).
-- A **pedalboard** in front of the amp, included: the **CS-26** compressor and the **TS '82** and **Dorado '94** overdrives.
+- A **pedalboard** in front of the amp, included: the **CS-26** compressor, the **TS '82** and **Dorado '94** overdrives and the **Photocell Vibe**.
 
 As a result, the cleans are big and round with a lot of headroom, the reverb is deep and the vibrato throbs. The amp cleans up when you roll back your guitar's volume, and it gets a thick, singing edge when you turn it up and dig in.
 
@@ -184,14 +184,16 @@ The custom reissue of this amp, from the early 2000s, added two switches on the 
 
 ## The Pedalboard
 
-Click the **PEDALS** card on the grille to open the pedalboard: three pedals from the Main St line in front of the amp, always in this order, as on a real board: **CS-26 → TS '82 → Dorado '94 → amp**. The guitar comes in on the right and the last cable goes to the amp on the left. They are the same circuit models as our free [CS-26](/cs-26), [TS '82](/ts82) and [Dorado '94](/dorado-94) plugins, included at no extra cost.
+Click the **PEDALS** card on the grille to open the pedalboard: four pedals from the Main St line in front of the amp, always in this order, as on a real board: **CS-26 → TS '82 → Dorado '94 → Photocell Vibe → amp**. The guitar comes in on the right and the last cable goes to the amp on the left. They are the same circuit models as our free [CS-26](/cs-26), [TS '82](/ts82), [Dorado '94](/dorado-94) and [Photocell Vibe](/photocell-vibe) plugins, included at no extra cost.
 
-- **Step on the switch:** The stomp button (on the TS '82, the whole lower pad) turns a pedal on and off; the LED and the line under the pedal show it (clicking that line works too). A pedal that is off is out of the signal path and uses no CPU. Switching is click-free. The plugin starts with all three off: the amp on its own.
-- **Knobs** go from 0 to 10, as on the pedals; double-click returns a knob to its default. The defaults keep about the same level when you step on a pedal, with a normal single-coil guitar: TS '82 Drive 5, Tone 5, Level 5.5; Dorado '94 Gain 3, Treble 5, Output 1.5 (its unity point is low, as on the original: it has a lot of output); CS-26 Sustain 5, Attack 5, Blend 10, Ratio 4:1, Bass flat, Volume 7.6.
+- **Step on the switch:** The stomp button (on the TS '82, the whole lower pad) turns a pedal on and off; the LED and the line under the pedal show it (clicking that line works too). A pedal that is off is out of the signal path and uses no CPU. Switching is click-free. The plugin starts with all four off: the amp on its own.
+- **Knobs** go from 0 to 10, as on the pedals; double-click returns a knob to its default. The defaults keep about the same level when you step on a pedal, with a normal single-coil guitar: TS '82 Drive 5, Tone 5, Level 5.5; Dorado '94 Gain 3, Treble 5, Output 1.5 (its unity point is low, as on the original: it has a lot of output); CS-26 Sustain 5, Attack 5, Blend 10, Ratio 4:1, Bass flat, Volume 7.6; Photocell Vibe Speed 4, Intensity 7, Volume 7.8, Chorus.
 - **CS-26:** RATIO (2:1, 4:1, LIMIT) and BASS (flat or 100 Hz) are the two small switches; the six amber LEDs show the gain reduction (3, 6, 9, 12, 15 and 20 dB).
+- **Photocell Vibe:** The late-'60s lamp-and-photocell vibe: a lamp and four light-dependent resistors sweep four phase stages. SPEED sets the rate (about 0.5 to 7.6 Hz), INTENSITY how deep the sweep goes and VOLUME its output. The small switch picks **CHORUS** (dry and swept signal mixed: the classic throb) or **VIBRATO** (only the swept signal: a pitch wobble), which comes out about 3 dB louder at the same VOLUME, as on the original. The LAMP window lights up when the pedal is on. Don't confuse it with the amp's own **VIBRATO** on the footswitch: that is the Vibroverb's optical tremolo, which moves the volume, not the pitch.
 - **Levels:** There is no input or output trim per pedal. The guitar level is set once, with the amp's INPUT, and each pedal hands its real output voltage to the next one and to the amp. Turning up a pedal's level pushes the amp harder, as in a real rig: past Volume 3 or so the power section is already breaking up, so a boost mostly adds drive and compression rather than loudness.
 - **TS '82 or Dorado '94?** The TS '82 is the classic mid-hump overdrive; the Dorado '94 is the transparent one, which keeps the guitar's own voice (a good match for humbuckers). They can be stacked, but most players use one at a time.
 - **Why the compressor first?** That's where a compressor usually goes: it evens out your picking before the overdrive, so the drive stays consistent and the notes sustain longer.
+- **Why the vibe last?** A modulation usually goes at the end of the board, after the drive, so it sweeps the whole sound right before the amp.
 
 ---
 
@@ -224,7 +226,7 @@ The preset pill at the top steps through presets (previous / next) and shows a r
 - **Input / Output:** Digital gain trims (in dB) with their meters. Below them are the peak voltage reaching the amp (see *Setting the Input Level*) and the output level in dBFS.
 - **Oversampling (1×, 2×, 4×):** Runs the amp and the pedals at a higher internal sample rate.
   - **2×** is the default and the right choice at 44.1 or 48 kHz.
-  - **4×** smooths the top end a bit more when the amp is breaking up hard, at about twice the CPU. With two or three pedals on it needs most of a CPU core: stay at 2× if you hear dropouts.
+  - **4×** smooths the top end a bit more when the amp is breaking up hard, at about twice the CPU. With two or more pedals on it needs most of a CPU core: stay at 2× if you hear dropouts.
   - **1×** saves CPU and is fine at 88.2 kHz and above.
   - The internal rate never goes past about 200 kHz, so the choices depend on your project's sample rate: up to 4× at 44.1 or 48 kHz, up to 2× at 88.2 or 96 kHz, and 1× at 176.4 or 192 kHz. Higher choices are greyed out, and the bar shows what is actually running.
 - **AUDIO (Standalone):** Opens the audio settings (interface, input channel, sample rate, buffer).
@@ -269,7 +271,7 @@ Both are 1964 blackface amps, but the PR '64 is a small 1×10 combo with a pair 
 It turns the Vibrato channel into a hotter, thicker channel that breaks up earlier, at the cost of the Normal channel and the vibrato. Try it with Volume around 4 to 6.
 
 **Can I use the pedals on their own, or in another order?**  
-The order is fixed (compressor, then the two overdrives), as on most boards. If you want them on their own, our free CS-26, TS '82 and Dorado '94 plugins are the same circuits.
+The order is fixed (compressor, then the two overdrives, then the vibe), as on most boards. If you want them on their own, our free CS-26, TS '82, Dorado '94 and Photocell Vibe plugins are the same circuits.
 
 **Can I activate the license before the trial ends?**  
 Yes, at any moment. Once you activate, the trial no longer counts.
