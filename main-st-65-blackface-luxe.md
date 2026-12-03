@@ -55,7 +55,7 @@ With 22 watts and a 12" speaker it sits between a small Princeton and a big Vibr
 | **macOS** | macOS 10.13 High Sierra or later. Universal binary: runs natively on both Intel and Apple Silicon Macs. |
 | **Linux** | x86_64, with glibc 2.35 or later (Ubuntu 22.04 and later, or equivalent distributions). |
 | **Formats** | VST3 on all three systems, plus Audio Unit (AU) on macOS for Logic Pro and GarageBand. A standalone application is also included, so you don't need a DAW at all. |
-| **CPU** | The whole amplifier, including the reverb and the vibrato, is solved sample by sample. At the default oversampling (2×) the amp alone takes about a fifth to a quarter of one core of a modern desktop CPU. Each pedal you turn on adds to it: the Zonk '65 the most, the Photocell Vibe almost nothing. If you hear dropouts, raise your audio buffer to 256 or 512 samples, or lower the oversampling. |
+| **CPU** | The whole amplifier, including the reverb and the vibrato, is solved sample by sample. At the default oversampling (2×) the amp alone takes about a fifth to a quarter of one core of a modern desktop CPU. Each pedal you turn on adds to it: the Zonk '65 the most, the Photocell Vibe almost nothing. If you hear dropouts, see [Performance & Dropouts](/performance). |
 
 ---
 
@@ -280,7 +280,7 @@ Only once, to activate. If you can't activate online, write to us and we'll send
 The original circuit is mono. Stereo comes from the cabinet, if you pan its two microphones.
 
 **I hear dropouts or crackles.**  
-The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin, and each pedal that is on adds to it (the fuzz the most). Raise your audio buffer to 256 or 512 samples, and keep oversampling at **2×** (or 1×) while you play, especially with pedals on.
+The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin, and each pedal that is on adds to it (the fuzz the most). Raise your audio buffer to 256 or 512 samples, and keep oversampling at **2×** (or 1×) while you play, especially with pedals on. If it still happens, read [Performance & Dropouts](/performance): on Windows, the *Balanced* power plan is the most common cause.
 
 **No audio is heard.**  
 Check the **POWER** switch on the panel, and that the guitar is in a jack of the channel you want. In the Standalone, open **AUDIO** in the bottom bar and check that your interface and the right input channel are selected. If the trial has ended, the amp stays silent until you activate a license.

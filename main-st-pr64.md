@@ -44,7 +44,7 @@ As a result, the cleans sparkle and the reverb blooms with your picking. The amp
 | **macOS** | macOS 10.13 High Sierra or later. Universal binary: runs natively on both Intel and Apple Silicon Macs. |
 | **Linux** | x86_64, with glibc 2.35 or later (Ubuntu 22.04 and later, or equivalent distributions). |
 | **Formats** | VST3 on all three systems, plus Audio Unit (AU) on macOS for Logic Pro and GarageBand. A standalone application is also included, so you don't need a DAW at all. |
-| **CPU** | This is the most demanding plugin in our line: the whole amplifier, including the reverb and the tremolo, is solved sample by sample. A modern computer runs it comfortably at the default oversampling (2×). If you hear dropouts, raise your audio buffer to 256 or 512 samples, or set oversampling to 1×. |
+| **CPU** | This is the most demanding plugin in our line: the whole amplifier, including the reverb and the tremolo, is solved sample by sample. A modern computer runs it comfortably at the default oversampling (2×). If you hear dropouts, see [Performance & Dropouts](/performance). |
 
 ---
 
@@ -221,7 +221,7 @@ Only once, to activate. If you can't activate online, write to us and we'll send
 The original circuit is mono. Stereo comes from the cabinet, if you pan its two microphones.
 
 **I hear dropouts or crackles.**  
-The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin. Raise your audio buffer to 256 or 512 samples, and keep oversampling at **1× or 2×** while you play. Switch to 4× or 8× only for the final export.
+The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin. Raise your audio buffer to 256 or 512 samples, and keep oversampling at **1× or 2×** while you play. Switch to 4× or 8× only for the final export. If it still happens, read [Performance & Dropouts](/performance): on Windows, the *Balanced* power plan is the most common cause.
 
 **No audio is heard.**  
 Check the **POWER** switch on the panel. In the Standalone, open **AUDIO** in the bottom bar and check that your interface and the right input channel are selected. If the trial has ended, the amp stays silent until you activate a license.

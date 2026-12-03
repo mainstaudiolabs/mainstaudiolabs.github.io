@@ -30,5 +30,7 @@ If you have a question, run into an installation or license issue, or find somet
   <button class="rock-copy-btn" @click="copyEmail">{{ btnText }}</button>
 </div>
 
+**Clicks, crackles or dropouts?** Read [Performance & Dropouts](/performance) first. Most of the time it's a power setting of your computer, not the plugin, and it takes a minute to fix.
+
 </div>
 </div>
