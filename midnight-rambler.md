@@ -40,7 +40,7 @@ Unlike static impulse responses or generic digital modeling plugins that feel st
 * **Intelligent Input Protection & Noise Suppression:** Built-in adaptive Noise Gate (-58 dBFS) and pre-NAM -0.1 dBFS analog waveshaper limiter ensure pristine signal integrity with zero background hiss.
 * **Mix-Ready Studio Suite:** Independent post-amp State-Variable TPT filters (Bass HP & Tone LP) combined with zero-latency 1971 Oxford 12" studio cabinet convolution (Royer R121 ribbon and Shure SM57).
 * **Integrated Precision Chromatic Tuner:** High-accuracy pitch engine with illuminated retro VU meter and dual detection algorithms (YIN / MPM).
-* **Zero Latency & 100% Free:** No accounts, no dongles, ultra-low CPU consumption. Plug in, turn up, and sound like a classic record immediately.
+* **Zero Latency & 100% Free:** No accounts, no dongles. Plug in, turn up, and sound like a classic record immediately.
 
 ---
 

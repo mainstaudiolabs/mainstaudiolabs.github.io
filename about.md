@@ -20,45 +20,32 @@ function copyEmail() {
 
 # About Main St Audio Labs
 
-Main St Audio Labs is a personal project born at the intersection of vintage rock 'n' roll passion, analog modeling, and software engineering.
+Hi, I'm **Emiliano Tegli**. I play guitar, I write software, and for years I have been chasing the sound of the records I grew up with. Main St Audio Labs is where those two things meet.
 
 ---
 
-## The Story Behind the Labs
+## What we do
 
-Main St Audio Labs was founded by **Emiliano Tegli**, an independent audio developer, guitarist, and tone enthusiast obsessed with the raw, dynamic, and touch-sensitive guitar sounds of the late 1960s and early 1970s. 
+We take classic electronic circuits, the amps and pedals behind the guitar sounds of the 1950s, 60s and 70s, and rebuild them in digital, part by part.
 
-The name is a direct tribute to the legendary basement sessions of the Rolling Stones' *Exile on Main St.*—an era where records were greasy, valves were pushed to their melting point, and guitar tones had a tridimensional, organic warmth that defined rock music.
+We don't sample them and we don't fake them with a pile of EQ curves. We start from the original schematic: every tube, transformer, capacitor and resistor that shapes the sound. Then we write the code that solves that circuit in real time, the same way the real one behaves when electricity runs through it. That is why the amps clean up when you roll back your guitar's volume, sag when you dig in, and break up the way the originals do.
 
----
-
-## Why Main St Audio Labs?
-
-Modern audio plugins have become incredibly powerful, but they often get in the way of making music. Musicians and producers are frequently forced to navigate infinite parameters, coordinate complex routings, scroll through hundreds of presets, and deal with bloated setups that drain CPU resources.
-
-We believe in a different approach: **The Simplicity Manifesto.**
-
-### 📻 1. Calibrated to the Records (Mix-Ready)
-Instead of giving you raw, unpolished emulations and leaving you to struggle with post-equalization, we do the heavy lifting beforehand. Each plugin is meticulously tuned and calibrated by studying the exact guitar, synth, and dynamic responses heard on classic studio albums and live records, ensuring they fit immediately into your mix.
-
-### ⚡ 2. Ultra-Low CPU & Maximum Performance
-We believe your computer should focus on your music, not on running heavy graphics or inefficient DSP loops. All of our tools are built using highly optimized audio engines and lightweight DSP code that deliver maximum performance with an extremely low CPU footprint, letting you run multiple instances without breaking a sweat.
+It is slow, detailed work, and it is the part we enjoy the most. Each plugin starts at the workbench with the schematic and ends with a guitar plugged in, playing along with the records until it feels right.
 
 ---
 
-## Our Mission
+## Why the name
 
-To build virtual boutique audio tools that sound raw, feel organic, and get completely out of the way of your inspiration.
-
-No registration walls, no bloated setups—just plug in, turn the knobs, and play.
+The name comes from the Rolling Stones' *Exile on Main St.*, recorded in a basement in the south of France in 1971. Greasy, loud, alive. That is the sound we keep going back to, and the reason all of this started.
 
 ---
 
-## 🤝 Friends &amp; Collaborators
+## How we build them
 
-Main St Audio Labs is supported by passionate musicians, tone chasers, and friends who contribute their ears, feedback, and expertise to our research:
+* **Simple to use.** A few knobs, like the real thing. No endless menus or hundreds of presets to scroll through.
+* **Free to play.** No registration walls and no subscriptions. Plug in, turn the knobs, and play.
 
-* **Claudio Crespino** &mdash; Special thanks for his invaluable collaboration, testing, and continuous support across our audio projects.
+---
 
 <NewsletterSubscribe />
 
@@ -66,17 +53,13 @@ Main St Audio Labs is supported by passionate musicians, tone chasers, and frien
 
 ## Contact &amp; Feedback
 
-We are always listening. If you have any suggestions, audio tracks you want to share, or custom cabinet requests, feel free to copy our email below:
+We'd love to hear from you. Ideas, a circuit you'd like to see rebuilt, a track you recorded with our plugins, or just to say hi, write to us:
 
 <div class="rock-copy-email-wrapper inline">
   <span class="rock-email-text">mainstaudiolabs@gmail.com</span>
   <button class="rock-copy-btn" @click="copyEmail">{{ btnText }}</button>
 </div>
 
-<p style="margin-top: 2rem; margin-bottom: 1rem;">If you would like to support our independent research and help us keep our plugins free, you can support us with Card or PayPal:</p>
-
-<div>
-  <a href="/support" class="rock-btn rock-btn-primary" style="display: inline-block; text-align: center;">Support the Lab (Ko-fi) ☕</a>
-</div>
+<p style="margin-top: 2rem; margin-bottom: 1rem;">Having a problem with a plugin? Write to the same address with any question, issue or bug, and we will help you sort it out.</p>
 
 </div>

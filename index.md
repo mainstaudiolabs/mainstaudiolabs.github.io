@@ -59,7 +59,7 @@ description: "Guitar amp and pedal plugins rebuilt part by part from the real ci
     <span class="rock-email-text">mainstaudiolabs@gmail.com</span>
     <button class="rock-copy-btn" @click="copyEmail">{{ btnText }}</button>
   </div>
-  <a href="/support" class="btn btn-ghost">Support the Lab (Ko-fi) ☕</a>
+  <a href="/support" class="btn btn-ghost">Need help? Support</a>
 </div>
 
 <script setup>

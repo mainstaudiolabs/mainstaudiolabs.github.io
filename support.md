@@ -2,20 +2,33 @@
 layout: doc
 sidebar: false
 aside: false
-title: Support the Lab - Main St Audio Labs
+title: Support - Main St Audio Labs
 ---
+
+<script setup>
+import { ref } from 'vue'
+const btnText = ref('Copy Email')
+function copyEmail() {
+  navigator.clipboard.writeText('mainstaudiolabs@gmail.com')
+  btnText.value = 'Copied!'
+  setTimeout(function() { btnText.value = 'Copy Email' }, 2000)
+}
+</script>
 
 <div class="rock-container">
 <div class="rock-header">
-  <div class="rock-title">Support the Lab</div>
-  <div class="rock-subtitle">Help us keep developing free, high-quality audio plugins and signal processors</div>
+  <div class="rock-title">Support</div>
+  <div class="rock-subtitle">Questions, issues or problems with any of our plugins? Write to us.</div>
 </div>
-<div class="support-layout">
-  <!-- Ko-fi Section -->
-  <div class="support-card fiat-card">
-    <div class="support-card-title">Card or PayPal via Ko-fi</div>
-    <p class="support-card-desc">The fastest way to support the project. You can pay securely with Credit Card, PayPal, Apple Pay, or Google Pay. No registration required.</p>
-    <a href="https://ko-fi.com/mainstaudiolabs" target="_blank" class="rock-btn rock-btn-primary support-kofi-btn">Support on Ko-fi ☕</a>
-  </div>
+
+<div class="prose-page">
+
+If you have a question, run into an installation or license issue, or find something that doesn't sound or work the way it should, send us an email. Tell us which plugin and version you are using, your DAW and your operating system, and we will get back to you as soon as we can.
+
+<div class="rock-copy-email-wrapper inline">
+  <span class="rock-email-text">mainstaudiolabs@gmail.com</span>
+  <button class="rock-copy-btn" @click="copyEmail">{{ btnText }}</button>
+</div>
+
 </div>
 </div>
