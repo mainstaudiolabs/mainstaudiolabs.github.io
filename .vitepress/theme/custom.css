@@ -163,6 +163,16 @@ h1,h2,h3,h4,h5,h6{
   font-family:'IBM Plex Mono',monospace;font-size:.68rem;font-weight:700;letter-spacing:.08em;
   padding:.25rem .6rem;border-radius:4px;text-transform:uppercase;}
 .card-img img{max-height:100%;max-width:100%;object-fit:contain;}
+/* 03/12/2026: actualizacion reciente (plugin.update): la etiqueta de la tarjeta y el aviso arriba de la pagina */
+.card-updated{background:var(--amber);color:var(--red-ink);}
+.update-notice{border:1px solid var(--vp-c-border);border-left:4px solid var(--vp-c-brand-1);border-radius:8px;
+  background:var(--vp-c-bg-soft);padding:.9rem 1.1rem;margin:1rem 0 .2rem;}
+.update-notice-title{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--vp-c-brand-1);
+  text-transform:uppercase;letter-spacing:.06em;font-size:.8rem;margin-bottom:.4rem;}
+.update-notice ul{margin:.3rem 0 .5rem;padding-left:1.2rem;}
+.update-notice li{margin:.25rem 0;color:var(--vp-c-text-2);font-size:.92rem;}
+.update-notice p{margin:.3rem 0 0;color:var(--vp-c-text-2);font-size:.88rem;}
+.update-notice b{color:var(--vp-c-text-1);}
 .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
 .card-body h3{font-size:1.25rem !important;margin:0 !important;}
 .card-tag{color:var(--vp-c-text-3);font-size:.82rem;font-family:'IBM Plex Mono',monospace;}

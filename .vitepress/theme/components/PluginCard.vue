@@ -20,6 +20,8 @@ const alt = computed(() => props.plugin.modelRef ? props.plugin.name + ' – ' +
   <a class="card" :class="'card-' + (plugin.category || 'fx')" :href="withBase(href)">
     <div class="card-img">
       <span v-if="plugin.isNew" class="card-new">{{ ui.newBadge }}</span>
+      <!-- 03/12/2026: actualizacion reciente (plugin.update); NEW tiene prioridad -->
+      <span v-else-if="plugin.update" class="card-new card-updated">{{ ui.updatedBadge }} {{ plugin.update.version }}</span>
       <img :src="plugin.img" :alt="alt" loading="lazy" />
     </div>
     <div class="card-body">

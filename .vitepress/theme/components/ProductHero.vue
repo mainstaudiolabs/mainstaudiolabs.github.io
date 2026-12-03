@@ -30,6 +30,16 @@ const prefix = computed(() => localePrefix(localeIndex.value))
         </div>
         <p class="desc">{{ plugin.desc }}</p>
 
+        <!-- 03/12/2026: aviso de actualizacion (plugin.update): que hay de nuevo y como actualizar -->
+        <div v-if="plugin.update" class="update-notice">
+          <div class="update-notice-title">{{ ui.whatsNew }} {{ plugin.update.version }}<span v-if="plugin.update.date"> · {{ plugin.update.date }}</span></div>
+          <ul>
+            <li v-for="(u, i) in plugin.update.items" :key="i" v-html="u"></li>
+          </ul>
+          <p>{{ plugin.update.note || ui.alreadyOwn }}
+            <a v-if="plugin.update.notesUrl" :href="plugin.update.notesUrl" target="_blank" rel="noopener">{{ ui.releaseNotes }} ↗</a></p>
+        </div>
+
         <div v-if="plugin.soon" class="callout">{{ ui.soonNotice }}</div>
 
         <div class="product-cta-row">

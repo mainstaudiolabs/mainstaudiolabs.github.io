@@ -29,6 +29,14 @@ export const PLUGINS = {
     'main-st-vv64': {
       name: "Main St '64 V-Verb", category: 'amp', shortCode: "V-Verb", modelRef: '1964 Fender Vibroverb (blackface, 1x15)', tagline: 'Blackface 1964 · 40 W · 1x15 · Reverb · Vibrato · Pedalboard',
       img: '/MainStVV64.png', free: false, price: '$19', cardPrice: '$19 (1 month trial)', soon: false, isNew: false, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/V-Verb64-v1.1.0', buyUrl: 'https://payhip.com/b/ZG6Ji',
+      // 03/12/2026: aviso de actualizacion: etiqueta "UPDATED 1.1.0" en la tarjeta y "What's new" arriba de la pagina.
+      // Para otro plugin: el mismo campo (version, date, items en HTML, note opcional, notesUrl). Sacarlo cuando ya no sea noticia.
+      update: { version: '1.1.0', date: 'December 2026',
+        items: ["<b>Photocell Vibe</b> on the pedalboard: the late-'60s lamp-and-photocell vibe, in chorus or vibrato, right before the amp.",
+                "Fixed a crash that could happen when closing the plugin window.",
+                "Fewer dropouts: up to about half the CPU when the amp is breaking up hard for a long time, for example with an overdrive in front."],
+        note: 'Already have it? Download 1.1.0 and install it over 1.0.0: your license keeps working (nothing to activate again) and your presets carry over.',
+        notesUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/V-Verb64-v1.1.0' },
       desc: "The 1964 blackface Vibroverb, rebuilt tube by tube: two channels, a tube-driven spring reverb, the optical vibrato, a pair of 6L6GC, a GZ34 rectifier and a 15\" speaker, all working together as in the real amp. Big, round cleans with a lot of headroom, deep reverb and a throbbing vibrato, and a thick, singing edge when you turn it up. With the '64 Custom switches and a pedalboard in front: a compressor, two overdrives and a vibe.",
       specs: ["The whole circuit, tube by tube, solved in real time, not sampled", "Two channels, Normal and Vibrato, four input jacks and Bright switches", "Treble, Bass and Volume, with the taper of the original pots", "Tube-driven spring reverb: 12AT7 driver, reverb transformer and a long spring tank", "Optical vibrato: a neon lamp and a photocell, with Speed and Intensity", "Push-pull pair of 6L6GC with negative feedback: about 40 watts of clean headroom", "GZ34 tube rectifier: the sag you feel when you dig in", "'64 Custom switches: STOCK / MOD circuit and TUBE / DIODE rectifier", "Pedalboard included: CS-26 compressor, TS '82 and Dorado '94 overdrives, Photocell Vibe", "15\" ceramic speaker that reacts with the power tubes, six mics", "Presets and a built-in tuner", "30-day full trial, then $19 one-time"],
       notice: {
