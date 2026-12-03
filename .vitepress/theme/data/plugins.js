@@ -3,11 +3,11 @@
 export const PLUGINS = {
   root: {
     // 30/11/2026: Main St '65 Blackface Luxe (Deluxe Reverb AB763, blackface 1965, 1x12). Licencia en Payhip, US$ 19
-    // (https://payhip.com/b/qT520). soon: true hasta publicar el release (downloadUrl, nombre a confirmar).
+    // (https://payhip.com/b/qT520). 03/12/2026: 1.0.0 publicado (release 65BlackfaceLuxe-v1.0.0).
     'main-st-65-blackface-luxe': {
       name: "Main St '65 Blackface Luxe", category: 'amp', shortCode: "Luxe '65", modelRef: '1965 Fender Deluxe Reverb (blackface, 1x12)', tagline: 'Blackface 1965 · 22 W · 1x12 · Reverb · Vibrato · Five pedals',
-      img: '/MainSt65BlackfaceLuxe.png', free: false, price: '$19', cardPrice: '$19 (1 month trial)', soon: true, isNew: true, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/BlackfaceLuxe65-v1.0.0', buyUrl: 'https://payhip.com/b/qT520',
-      desc: "The 1965 blackface Deluxe Reverb, rebuilt tube by tube: two channels, a tube-driven spring reverb, the optical vibrato, a pair of 6V6GT, a GZ34 rectifier and a 12\" speaker, all working together as in the real amp. Sparkling cleans, deep reverb and a throbbing vibrato, and the sweet, singing breakup of a pair of 6V6 at a volume you can play at home. With a five-pedal board in front: a compressor, a germanium fuzz, two overdrives and a photocell vibe.",
+      img: '/MainSt65BlackfaceLuxe.png', free: false, price: '$19', cardPrice: '$19 (1 month trial)', soon: false, isNew: true, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/65BlackfaceLuxe-v1.0.0', buyUrl: 'https://payhip.com/b/qT520',
+      desc: "The 1965 blackface Deluxe Reverb, rebuilt tube by tube: two channels, a tube-driven spring reverb, the optical vibrato, a pair of 6V6GT, a GZ34 rectifier and a 12\" speaker, all working together as in the real amp. Sparkling cleans, deep reverb and a throbbing vibrato, and the sweet, singing breakup of a pair of 6V6 at a volume you can play at home. With a five-pedal board in front: a compressor, a germanium fuzz, two overdrives and a Uni-Vibe-style vibe.",
       specs: ["The whole circuit, tube by tube, solved in real time, not sampled", "Two channels, Normal and Vibrato, four input jacks", "Treble, Bass and Volume, with the taper of the original pots", "Tube-driven spring reverb: 12AT7 driver, reverb transformer and a long spring tank", "Optical vibrato: a neon lamp and a photocell, with Speed and Intensity", "Push-pull pair of 6V6GT, biased hot: about 22 watts that break up early and sweet", "GZ34 tube rectifier: the sag you feel when you dig in", "Pedalboard included: CS-26 compressor, Zonk '65 fuzz, TS '82 and Dorado '94 overdrives, Photocell Vibe", "12\" ceramic speaker that reacts with the power tubes, six mics", "Presets and a built-in tuner", "30-day full trial, then $19 one-time"],
       notice: {
         title: 'New to the Deluxe Reverb? Read this first',
