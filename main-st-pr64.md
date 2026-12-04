@@ -29,6 +29,7 @@ Every stage of the circuit interacts and is solved in real time with Wave Digita
 - A **GZ34** tube rectifier power supply. Its sag compresses and blooms with your picking.
 - A **Jensen P10R** 10" alnico speaker modelled as a reactive electrical load that interacts with the power tubes.
 - Our own impulse responses of that speaker in a 1×10 combo cabinet: four microphones, each at four positions.
+- In front of the amp, a **pedalboard** with four pedal circuit models: a compressor, two overdrives and a photocell vibe.
 
 As a result, the cleans sparkle and the reverb blooms with your picking. The amp cleans up when you roll back your guitar's volume, and it develops a warm, singing edge when you turn it up.
 
@@ -44,7 +45,7 @@ As a result, the cleans sparkle and the reverb blooms with your picking. The amp
 | **macOS** | macOS 10.13 High Sierra or later. Universal binary: runs natively on both Intel and Apple Silicon Macs. |
 | **Linux** | x86_64, with glibc 2.35 or later (Ubuntu 22.04 and later, or equivalent distributions). |
 | **Formats** | VST3 on all three systems, plus Audio Unit (AU) on macOS for Logic Pro and GarageBand. A standalone application is also included, so you don't need a DAW at all. |
-| **CPU** | This is the most demanding plugin in our line: the whole amplifier, including the reverb and the tremolo, is solved sample by sample. A modern computer runs it comfortably at the default oversampling (2×). If you hear dropouts, see [Performance & Dropouts](/performance). |
+| **CPU** | This is the most demanding plugin in our line: the whole amplifier, including the reverb and the tremolo, is solved sample by sample, and each pedal that is on adds to it. A modern computer runs it comfortably at the default oversampling (2×). If you hear dropouts, see [Performance & Dropouts](/performance). |
 
 ---
 
@@ -141,6 +142,23 @@ The original Princeton Reverb came with a two-button footswitch, and it is on th
 
 ---
 
+![Pedalboard](/MainStPR64pedals.png)
+
+## The Pedalboard
+
+Click the **PEDALS** card on the grille, between the footswitch and the cabinet, to open the pedalboard: four pedals from the Main St line in front of the amp, always in this order, as on a real board: **CS-26 → TS '82 → Dorado '94 → Photocell Vibe → amp**. The guitar comes in on the right and the last cable goes to the amp on the left. They are the same circuit models as our free [CS-26](/cs-26), [TS '82](/ts82), [Dorado '94](/dorado-94) and [Photocell Vibe](/photocell-vibe) plugins, included at no extra cost.
+
+- **Step on the switch:** The stomp button (on the TS '82, the whole lower pad) turns a pedal on and off; the LED and the line under the pedal show it (clicking that line works too). A pedal that is off is out of the signal path and uses no CPU. Switching is click-free. The plugin starts with all four off: the amp on its own.
+- **Knobs** go from 0 to 10, as on the pedals; double-click returns a knob to its default. The defaults keep about the same level when you step on a pedal, with a normal single-coil guitar: TS '82 Drive 5, Tone 5, Level 5.5; Dorado '94 Gain 3, Treble 5, Output 1.5 (its unity point is low, as on the original: it has a lot of output); CS-26 Sustain 5, Attack 5, Blend 10, Ratio 4:1, Bass flat, Volume 7.6; Photocell Vibe Speed 4, Intensity 7, Volume 7.8, Chorus.
+- **CS-26:** RATIO (2:1, 4:1, LIMIT) and BASS (flat or 100 Hz) are the two small switches; the six amber LEDs show the gain reduction (3, 6, 9, 12, 15 and 20 dB).
+- **Photocell Vibe:** The late-'60s lamp-and-photocell vibe: a lamp and four light-dependent resistors sweep four phase stages. SPEED sets the rate (about 0.5 to 7.6 Hz), INTENSITY how deep the sweep goes and VOLUME its output. The small switch picks **CHORUS** (dry and swept signal mixed: the classic throb) or **VIBRATO** (only the swept signal: a pitch wobble), which comes out about 3 dB louder at the same VOLUME, as on the original. The LAMP window lights up when the pedal is on. Don't confuse it with the amp's own **VIBRATO** on the footswitch: that is the Princeton Reverb's bias tremolo, which moves the volume, not the pitch. The two can run together.
+- **Levels:** There is no input or output trim per pedal. The guitar level is set once, with the amp's INPUT, and each pedal hands its real output voltage to the next one and to the amp. Turning up a pedal's level pushes the amp harder, as in a real rig: the Princeton Reverb breaks up early, so a boost mostly adds drive and compression rather than loudness.
+- **TS '82 or Dorado '94?** The TS '82 is the classic mid-hump overdrive; the Dorado '94 is the transparent one, which keeps the guitar's own voice (a good match for humbuckers). They can be stacked, but most players use one at a time.
+- **Why the compressor first?** That's where a compressor usually goes: it evens out your picking before the overdrive, so the drive stays consistent and the notes sustain longer.
+- **Why the vibe last?** A modulation usually goes at the end of the board, after the drive, so it sweeps the whole sound right before the amp.
+
+---
+
 ![Cabinet](/MainStPR64mics.png)
 
 ## The Cabinet
@@ -161,16 +179,18 @@ The preset pill at the top steps through presets (previous / next) and shows a r
 
 - **Factory:** *default* (the plugin as it opens). The sweet spots are yours to find.
 - **Mine:** **save** stores your own. The menu also has **SAVE AS NEW**, **RENAME**, **DELETE**, **IMPORT** and **OPEN FOLDER**.
-- A preset stores the amplifier, the footswitch and the cabinet (knobs, input jack, reverb and vibrato on/off, microphones). It doesn't store Input, Output, oversampling, the POWER switch or the tuner.
+- A preset stores the amplifier, the footswitch, the pedalboard and the cabinet (knobs, input jack, reverb and vibrato on/off, every pedal, microphones). It doesn't store Input, Output, oversampling, the POWER switch or the tuner. Presets saved with 1.0.0 open with all the pedals off.
 
 ---
 
 ## The Bottom Bar
 
 - **Input / Output:** Digital gain trims (in dB) with their meters. Below them are the peak voltage reaching the amp (see *Setting the Input Level*) and the output level in dBFS.
-- **Oversampling (1×, 2×, 4×, 8×):**
-  - **1× / 2×:** For tracking and playing live, with lower CPU use and lower latency. 2× is the default.
-  - **4× / 8×:** For mixing and rendering, with even cleaner harmonics. CPU use rises in proportion: on modest systems, use them only for the final export.
+- **Oversampling (1×, 2×, 4×):** Runs the amp and the pedals at a higher internal sample rate.
+  - **2×** is the default and the right choice at 44.1 or 48 kHz.
+  - **4×** smooths the top end a bit more when the amp is breaking up hard, at about twice the CPU. With two or more pedals on it needs most of a CPU core: stay at 2× if you hear dropouts.
+  - **1×** saves CPU and is fine at 88.2 kHz and above.
+  - The internal rate never goes past about 200 kHz, so the choices depend on your project's sample rate: up to 4× at 44.1 or 48 kHz, up to 2× at 88.2 or 96 kHz, and 1× at 176.4 or 192 kHz. Higher choices are greyed out, and the bar shows what is actually running.
 - **AUDIO (Standalone):** Opens the audio settings (interface, input channel, sample rate, buffer).
 
 ---
@@ -211,6 +231,9 @@ The 5E3 is a 1950s tweed with two interacting channels and a single tone knob. I
 **Can I use only the reverb?**  
 The reverb is part of the amp circuit, so it comes with the amp. If you want a standalone spring reverb to put in front of any amp, try our free **Main St '63 Spring**.
 
+**Can I use the pedals on their own, or in another order?**  
+The order is fixed (compressor, then the two overdrives, then the vibe), as on most boards. If you want them on their own, our free CS-26, TS '82, Dorado '94 and Photocell Vibe plugins are the same circuits.
+
 **Can I activate the license before the trial ends?**  
 Yes, at any moment. Once you activate, the trial no longer counts.
 
@@ -221,7 +244,7 @@ Only once, to activate. If you can't activate online, write to us and we'll send
 The original circuit is mono. Stereo comes from the cabinet, if you pan its two microphones.
 
 **I hear dropouts or crackles.**  
-The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin. Raise your audio buffer to 256 or 512 samples, and keep oversampling at **1× or 2×** while you play. Switch to 4× or 8× only for the final export. If it still happens, read [Performance & Dropouts](/performance): on Windows, the *Balanced* power plan is the most common cause.
+The whole circuit is solved sample by sample, which takes more CPU than a typical amp plugin, and each pedal that is on adds to it. Raise your audio buffer to 256 or 512 samples, and keep oversampling at **2×** (or 1×) while you play, especially with pedals on. If it still happens, read [Performance & Dropouts](/performance): on Windows, the *Balanced* power plan is the most common cause.
 
 **No audio is heard.**  
 Check the **POWER** switch on the panel. In the Standalone, open **AUDIO** in the bottom bar and check that your interface and the right input channel are selected. If the trial has ended, the amp stays silent until you activate a license.
@@ -238,7 +261,7 @@ Check the **POWER** switch on the panel. In the Standalone, open **AUDIO** in th
 - Developed with the JUCE framework.
 - Typefaces: Barlow Condensed and IBM Plex Mono (SIL Open Font License 1.1), Yellowtail (Apache License 2.0).
 
-*All product names, trademarks and registered trademarks mentioned (including Fender, Princeton Reverb, Jensen, Shure, Royer, AKG and Focusrite) belong to their respective owners. They are referenced only for historical context and to identify the analog equipment that was modelled. Main St Audio Labs is an independent developer and is not affiliated with, endorsed by or sponsored by these companies.*
+*All product names, trademarks and registered trademarks mentioned (including Fender, Princeton Reverb, Ibanez, Tube Screamer, Klon, Centaur, Uni-Vibe, Jensen, Shure, Royer, AKG and Focusrite) belong to their respective owners. They are referenced only for historical context and to identify the analog equipment that was modelled. Main St Audio Labs is an independent developer and is not affiliated with, endorsed by or sponsored by these companies.*
 
 Questions, problems, or something you recorded with it? Copy our email and write to us:
 
