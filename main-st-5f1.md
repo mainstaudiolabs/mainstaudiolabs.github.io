@@ -15,7 +15,7 @@ function copyEmail() {
 This manual describes the use, the design and the technical specifications of the **Main St 5F1** amplifier.
 
 <div style="margin: 1.25rem 0 1.75rem; text-align: center;">
-  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.0.2" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Main St 5F1 v1.0.2 (FREE) ⬇️</a>
+  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.1.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Main St 5F1 v1.1.0 (FREE) ⬇️</a>
 </div>
 
 ---
@@ -135,9 +135,10 @@ In addition to input calibration, the lower bar houses global utility controls a
 
 - **Sound card (Standalone):** Allows quick cycling between available input channels on your audio interface.
 - **Oversampling (1×, 2×, 4×, 8×):**  
-  Controls non-linear oversampling to eliminate digital aliasing:
+  Controls non-linear oversampling to eliminate digital aliasing (it applies to the amp and to the TS '82):
   - **1× / 2×:** Optimal for real-time tracking, live performance, and low-latency monitoring with very low CPU load.
   - **4× / 8×:** Recommended for final mixing and rendering/bouncing, delivering pristine harmonic clarity. Please keep in mind that higher oversampling proportionally increases CPU demand; on systems with modest specifications, it is best reserved for export (see *Frequently Asked Questions* below).
+  - The internal rate never goes past about 400 kHz, so the highest choice depends on your project's sample rate: 8× at 44.1 or 48 kHz, 4× at 88.2 or 96 kHz, 2× at 176.4 or 192 kHz. The pill shows what is actually running. At very low sample rates (below about 20 kHz) the oversampling goes up on its own.
 
 ---
 
@@ -155,6 +156,21 @@ Faithful to the minimalist 1950s design, the upper panel features only the origi
   - **Direct:** Bypasses the internal cabinet simulation entirely, allowing you to use your own external impulse responses (IRs) or speaker loader plugins.
 
 *Both cabinet captures represent a vintage Jensen P10R speaker mounted in an open-back Princeton-style cabinet, calculated using comprehensive physical and acoustic models.*
+
+---
+
+![TS '82](/MainSt5F1_ts82.png)
+
+## The TS '82 Pedal
+
+New in 1.1.0: a classic green overdrive in front of the amp, the same circuit model as our free [TS '82](/ts82) plugin (and the one on the pedalboards of the PR '64 and the V-Verb). A mid-hump overdrive into a small tweed amp is one of the oldest tricks in the book: it tightens the low end and pushes the 12AX7 and the 6V6 harder.
+
+- **Open it** by clicking the small green pedal under **INPUT JACK**. Its LED and the line under it show whether it is on.
+- **Step on the switch:** the whole lower pad of the pedal turns it on and off (clicking the line under the pedal works too). When it is off it is out of the signal path and uses no CPU. It starts off: the amp on its own.
+- **DRIVE, TONE and LEVEL** go from 0 to 10; double-click returns a knob to its default (Drive 5, Tone 5, Level 5.5: about the same level as the guitar on its own, with a normal single-coil pickup).
+- **Levels:** there is no trim on the pedal. Set **INPUT** for your guitar as usual (see *Input Calibration*); the pedal hands its real output voltage to the amp, so turning LEVEL up pushes the amp harder, as in a real rig.
+- **With Jack 2:** the pedal sits before the jack, as on the floor: it sees your guitar's full level and the jack's −6 dB divider comes after it. The darker pickup loading of Jack 2 doesn't apply with the pedal on, because the pickup then sees the pedal's input, not the amp.
+- **CPU:** the pedal costs a little more than the amp itself (the 5F1 is very light). With both, the default 2× still leaves plenty of headroom.
 
 ---
 
@@ -196,6 +212,7 @@ The original 5F1 circuit is intrinsically mono: a single preamplifier, one singl
 Component-level physical modeling solves non-linear differential equations sample-by-sample to capture genuine tube dynamics. To ensure effortless performance on any machine:
 - **For real-time tracking or playing live:** Keep oversampling set to **1× or 2×**. CPU utilization remains very low and latency is imperceptible.
 - **For mixing and offline bouncing:** Switch to **4× or 8×** prior to exporting your final track in your DAW, where real-time latency constraints are no longer an issue.
+- **Still hearing dropouts?** On Windows, set the power plan to *High performance*: with *Balanced*, the processor slows down and doesn't speed up in time. More in [Performance & Dropouts](https://mainstaudiolabs.github.io/performance.html).
 
 **I entered my license key, but why does the welcome dialog still appear?**  
 The registration dialog is designed to display once per initial application session. If it appears repeatedly on every launch after saving your key, please reach out via our contact email and we will gladly assist you.
@@ -212,10 +229,10 @@ Check the bottom bar. If you see **NO AUDIO INPUT** highlighted in red, click on
 - Developed with the JUCE framework.
 - Typefaces: Lobster, Caveat, and IBM Plex Mono (SIL Open Font License 1.1).
 
-*All product names, trademarks, and registered trademarks mentioned (including Fender, Champ, Princeton, Jensen, Shure, SM57, and SM94) are property of their respective owners and are referenced solely for historical context and descriptive identification of the modeled analog equipment. Main St Audio Labs is an independent developer and has no affiliation, endorsement, or commercial sponsorship from these companies.*
+*All product names, trademarks, and registered trademarks mentioned (including Fender, Champ, Princeton, Ibanez, Tube Screamer, Jensen, Shure, SM57, and SM94) are property of their respective owners and are referenced solely for historical context and descriptive identification of the modeled analog equipment. Main St Audio Labs is an independent developer and has no affiliation, endorsement, or commercial sponsorship from these companies.*
 
 <div style="margin: 1.75rem 0; text-align: center;">
-  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.0.2" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Main St 5F1 v1.0.2 (FREE) ⬇️</a>
+  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.1.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Main St 5F1 v1.1.0 (FREE) ⬇️</a>
 </div>
 
 If you record something with this amplifier, we want to hear it. Copy our email to send us the link:

@@ -146,10 +146,17 @@ export const PLUGINS = {
       specs: ["12AT7 input and 6V6 driver: more Dwell, a wetter and more aggressive splash", "Two dispersive springs, with the classic drip", "Dwell, Mixer, Tone and the reverb switch, like the unit", "DRY off and STEREO springs for buses", "Cable-length setting: darker as the cable gets longer", "Light on CPU"]
     },
     'main-st-5f1': {
-      name: 'Main St 5F1', category: 'amp', shortCode: '5F1', modelRef: '1956 Fender Tweed Champ 5F1', tagline: "Tweed 1956 · 5 Watts · Single-Ended",
-      img: '/MainSt5F1.png', free: true, soon: false, isNew: false, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.0.2',
-      desc: "The original 1956 tweed Champ circuit, rebuilt tube by tube: a 12AX7, a single 6V6 and a 5Y3 rectifier, working together as in the real amp. That's why one knob covers it all (sweet cleans down low, warm crunch in the middle, singing overdrive at the top) and why it answers your picking like the real thing.",
-      specs: ["12AX7 preamp: chimey cleans that break up when you dig in", "Single-ended 6V6: the sweet, compressed overdrive of small tweed amps", "5Y3 tube rectifier: the sag and bloom you feel under your pick", "Jensen P10R that reacts with the power tube", "Two inputs: Jack 2 is softer and darker, for hot pickups", "SM57 and SM94 cabinet takes, plus Direct", "Built-in tuner"]
+      name: 'Main St 5F1', category: 'amp', shortCode: '5F1', modelRef: '1956 Fender Tweed Champ 5F1', tagline: "Tweed 1956 · 5 Watts · Single-Ended · TS '82",
+      img: '/MainSt5F1.png', free: true, soon: false, isNew: false, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.1.0',
+      // 04/12/2026: aviso de la 1.1.0 (el TS '82 delante del ampli y los arreglos). Sacarlo cuando ya no sea noticia.
+      update: { version: '1.1.0', date: 'December 2026',
+        items: ["<b>TS '82 in front of the amp:</b> the classic green overdrive, the same circuit model as our free TS '82 plugin. Click the small pedal under INPUT JACK.",
+                "The level no longer changes with the sample rate (it was up to 3 dB louder at 96 kHz than at 44.1 kHz).",
+                "No more thump with no cabinet when the plugin opens, and a fix for the VST3 validator."],
+        note: 'Already have it? Download 1.1.0 and install it over 1.0.x: your projects carry over (the pedal opens switched off).',
+        notesUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/MainSt5F1-v1.1.0' },
+      desc: "The original 1956 tweed Champ circuit, rebuilt tube by tube: a 12AX7, a single 6V6 and a 5Y3 rectifier, working together as in the real amp. That's why one knob covers it all (sweet cleans down low, warm crunch in the middle, singing overdrive at the top) and why it answers your picking like the real thing. With a TS '82 overdrive in front, for that tight, pushed tweed sound.",
+      specs: ["12AX7 preamp: chimey cleans that break up when you dig in", "Single-ended 6V6: the sweet, compressed overdrive of small tweed amps", "5Y3 tube rectifier: the sag and bloom you feel under your pick", "Jensen P10R that reacts with the power tube", "Two inputs: Jack 2 is softer and darker, for hot pickups", "TS '82 overdrive in front of the amp (the circuit of our free TS '82)", "SM57 and SM94 cabinet takes, plus Direct", "Built-in tuner"]
     },
 
     'midnight-rambler': {
