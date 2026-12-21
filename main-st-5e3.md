@@ -1,3 +1,8 @@
+---
+title: "Main St 5E3 – Tweed Deluxe 5E3 Amp Plugin (1950s Tweed, VST3 / AU)"
+description: "Main St 5E3 models the 1950s Fender Tweed Deluxe 5E3 tube by tube: two interacting channels, a pair of 6V6, a 5Y3 rectifier and a 12-inch alnico speaker. It cleans up with your guitar's volume and roars when cranked. 30-day full trial, then $9. Windows, macOS and Linux."
+---
+
 <script setup>
 import { ref } from 'vue'
 const btnText = ref('Copy Email')

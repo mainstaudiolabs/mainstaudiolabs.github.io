@@ -1,6 +1,6 @@
 ---
 title: "Main St '64 V-Verb – Vibroverb Amp Plugin (1964 Fender Vibroverb AB763, Blackface 1x15, VST3 / AU)"
-description: "Main St '64 V-Verb models the 1964 blackface Fender Vibroverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6L6GC, a GZ34 rectifier and a 15\" speaker, plus the '64 Custom switches and a pedalboard with a compressor, two overdrives and a vibe. VST3 and AU for Windows, macOS and Linux."
+description: "Main St '64 V-Verb models the 1964 blackface Fender Vibroverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6L6GC, a GZ34 rectifier and a 15-inch speaker, plus the '64 Custom switches and a pedalboard with a compressor, two overdrives and a vibe. VST3 and AU for Windows, macOS and Linux."
 ---
 
 <!-- 03/11/2026: página del Main St '64 V-Verb (Vibroverb AB763), con la estructura de la del PR '64. Licencia en

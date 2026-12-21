@@ -1,3 +1,8 @@
+---
+title: "Vintage Tuner Stompbox – Free Guitar & Bass Tuner Plugin (VST3 / AU)"
+description: "Vintage Tuner Stompbox is a free chromatic tuner plugin with an analog-style needle, for guitar and bass, stable down to a low B. It uses no CPU with its window closed, so you can leave it on every track. VST3 and AU for Windows, macOS and Linux."
+---
+
 <script setup>
 import { ref } from 'vue'
 const btnText = ref('Copy Email')

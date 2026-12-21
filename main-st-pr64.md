@@ -1,3 +1,8 @@
+---
+title: "Main St PR '64 – Princeton Reverb-Style Amp Plugin (1964 Blackface, VST3 / AU)"
+description: "Main St PR '64 models the 1964 blackface Fender Princeton Reverb (AA1164) tube by tube: tube-driven spring reverb, bias tremolo, a pair of 6V6 and a 10-inch speaker, plus a four-pedal board. 30-day full trial, then $14. VST3 and AU for Windows, macOS and Linux."
+---
+
 <script setup>
 import { ref } from 'vue'
 const btnText = ref('Copy Email')

@@ -1,3 +1,8 @@
+---
+title: "Midnight Rambler – Free Tweed Deluxe Amp Pedal Plugin (NAM, VST3 / AU)"
+description: "Midnight Rambler is a free tweed amp in a pedal: neural captures (NAM) of a Tweed Deluxe with clean, edge and cranked channels, a 2x12 cabinet with two mics and a tuner. Light on CPU. VST3 and AU for Windows, macOS and Linux."
+---
+
 <script setup>
 import { ref } from 'vue'
 const btnText = ref('Copy Email')

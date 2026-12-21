@@ -3,6 +3,13 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: "Main St Audio Labs",
   description: "Record-Inspired Audio Tools and Signal Processors",
+  // 21/12/2026: sitemap para Google Search Console (sin las paginas de ejemplo de VitePress)
+  sitemap: {
+    hostname: 'https://mainstaudiolabs.github.io',
+    transformItems: (items) => items
+      .filter((i) => !/-examples/.test(i.url))
+      .map((i) => ({ ...i, url: i.url.replace(/\.html$/, '') }))
+  },
   head: [
     ['meta', { name: 'color-scheme', content: 'light dark' }]
   ],

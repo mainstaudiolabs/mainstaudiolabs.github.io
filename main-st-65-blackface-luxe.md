@@ -1,6 +1,6 @@
 ---
 title: "Main St '65 Blackface Luxe – Deluxe Reverb®-Style Amp Plugin (1965 Blackface AB763, 1x12, VST3 / AU)"
-description: "Main St '65 Blackface Luxe models the 1965 blackface Fender Deluxe Reverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6V6GT, a GZ34 rectifier and a 12\" speaker, plus a five-pedal board with a compressor, a germanium fuzz, two overdrives and a Uni-Vibe-style vibe. VST3 and AU for Windows, macOS and Linux."
+description: "Main St '65 Blackface Luxe models the 1965 blackface Fender Deluxe Reverb (AB763) tube by tube: two channels, tube-driven spring reverb, optical vibrato, a pair of 6V6GT, a GZ34 rectifier and a 12-inch speaker, plus a five-pedal board with a compressor, a germanium fuzz, two overdrives and a Uni-Vibe-style vibe. VST3 and AU for Windows, macOS and Linux."
 ---
 
 <!-- 30/11/2026: página del Main St '65 Blackface Luxe (Deluxe Reverb AB763), con la estructura de la del V-Verb.

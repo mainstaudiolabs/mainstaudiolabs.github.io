@@ -1,3 +1,8 @@
+---
+title: "Main St 5F1 – Free Tweed Champ 5F1 Amp Plugin (1956 Fender Champ, VST3 / AU)"
+description: "Main St 5F1 is a free amp plugin that models the 1956 Fender Tweed Champ 5F1 tube by tube: a 12AX7, a single 6V6 and a 5Y3 rectifier, with a TS-style overdrive in front and a tuner. No time limit. VST3 and AU for Windows, macOS and Linux."
+---
+
 <script setup>
 import { ref } from 'vue'
 const btnText = ref('Copy Email')
