@@ -42,6 +42,13 @@ const prefix = computed(() => localePrefix(localeIndex.value))
 
         <div v-if="plugin.soon" class="callout">{{ ui.soonNotice }}</div>
 
+        <!-- 21/12/2026: invitacion a probarlo con la propia guitarra (plugin.tryIt), arriba de los botones -->
+        <div v-if="!plugin.soon && plugin.tryIt" class="try-it">
+          <div class="try-it-title">Don't judge it by someone else's demo.</div>
+          <p><b>Plug in your own guitar.</b> 30 days, everything unlocked, no sign-up.</p>
+          <p>{{ plugin.tryIt }}</p>
+        </div>
+
         <div class="product-cta-row">
           <span v-if="plugin.soon" class="chip soon" style="font-size:1.05rem;">{{ ui.comingSoon }}</span>
           <span v-else-if="plugin.free === false && plugin.price" class="chip free" style="font-size:1.05rem;">{{ plugin.price }}</span>

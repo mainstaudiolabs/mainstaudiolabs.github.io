@@ -32,7 +32,11 @@ description: "Guitar amp and pedal plugins rebuilt part by part from the real ci
   <div class="catalog-head">
     <p class="eyebrow">Tube by tube</p>
     <h2>Tube Amp Plugins</h2>
-    <p class="catalog-intro">Classic Fender® circuits rebuilt tube by tube and solved in real time, not sampled: the 1965 blackface <b>Deluxe Reverb</b>, the 1964 blackface <b>Vibroverb</b> (both with a pedalboard in front) and <b>Princeton Reverb</b>, the 1950s tweed <b>Deluxe 5E3</b> and the 1956 tweed <b>Champ 5F1</b>. They clean up with your guitar's volume, sag when you dig in and break up like the real amps.</p>
+    <p class="catalog-intro">Classic tube amps rebuilt tube by tube and solved in real time, not sampled. From Fender®: the 1965 blackface <b>Deluxe Reverb</b> and the 1964 blackface <b>Vibroverb</b> and <b>Princeton Reverb</b> (all three with a pedalboard in front), the 1950s tweed <b>Deluxe 5E3</b> and the 1956 tweed <b>Champ 5F1</b>. They clean up with your guitar's volume, sag when you dig in and break up like the real amps.</p>
+    <div class="try-it">
+      <div class="try-it-title">Don't judge them by someone else's demo.</div>
+      <p><b>Plug in your own guitar.</b> Paid amps: 30 days, everything unlocked, no sign-up.</p>
+    </div>
   </div>
 
 <PluginGrid category="amp" />

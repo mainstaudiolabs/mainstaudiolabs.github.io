@@ -173,6 +173,11 @@ h1,h2,h3,h4,h5,h6{
 .update-notice li{margin:.25rem 0;color:var(--vp-c-text-2);font-size:.92rem;}
 .update-notice p{margin:.3rem 0 0;color:var(--vp-c-text-2);font-size:.88rem;}
 .update-notice b{color:var(--vp-c-text-1);}
+/* 21/12/2026: "Don't judge it by someone else's demo" (paginas de los amplis pagos y home) */
+.try-it{border-left:4px solid var(--amber);padding:.2rem 0 .2rem 1rem;margin:1.2rem 0;}
+.try-it-title{font-size:1.15rem;font-weight:700;line-height:1.35;color:var(--vp-c-text-1);margin-bottom:.35rem;}
+.try-it p,.vp-doc .try-it p{margin:.25rem 0 0;color:var(--vp-c-text-2);font-size:.95rem;line-height:1.6;}
+.try-it b{color:var(--vp-c-text-1);}
 .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
 .card-body h3{font-size:1.25rem !important;margin:0 !important;}
 .card-tag{color:var(--vp-c-text-3);font-size:.82rem;font-family:'IBM Plex Mono',monospace;}
