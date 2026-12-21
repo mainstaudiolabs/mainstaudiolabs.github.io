@@ -9,7 +9,7 @@ export const UI = {
     alreadyOwn: 'Already have it? Download it and install it over the old version: your presets and settings carry over.',
     soonNotice: '🕓 Still in development — coming soon for download.',
     tipJar: 'Tip jar', trial: 'trial',
-    trademarkDisclaimer: 'All product names, trademarks and registered trademarks mentioned (including Fender®, Princeton Reverb®, Deluxe®, Champ®, Ibanez®, Tube Screamer®, Klon® and Uni-Vibe®) belong to their respective owners and are used solely for historical context and to identify the analog circuits modeled. Main St Audio Labs is an independent developer and is not affiliated with, endorsed by or sponsored by Fender Musical Instruments Corporation, Hoshino Gakki (Ibanez), Klon LLC or Dunlop Manufacturing (Uni-Vibe).'
+    trademarkDisclaimer: 'All product names, trademarks and registered trademarks mentioned (including Fender®, Princeton Reverb®, Deluxe®, Champ®, Ibanez®, Tube Screamer®, Klon®, Uni-Vibe® and Darkglass® Microtubes® B7K) belong to their respective owners and are used solely for historical context and to identify the analog circuits modeled. Main St Audio Labs is an independent developer and is not affiliated with, endorsed by or sponsored by Fender Musical Instruments Corporation, Hoshino Gakki (Ibanez), Klon LLC, Dunlop Manufacturing (Uni-Vibe) or Darkglass Electronics.'
   }
 }
 

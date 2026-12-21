@@ -82,6 +82,16 @@ export const PLUGINS = {
         outro: "Players have been finding their sweet spots on this amp for sixty years. Search for <i>Princeton Reverb settings</i>; since the whole circuit is here, most of them work the same way. Details in <a href=\"#amplifier-controls\">Amplifier Controls</a>."
       },
     },
+    // 20/12/2026: Main St PreBass 1, preamp / overdrive de bajo (topologia del B7K Ultra). Licencia en Payhip, US$ 10
+    // (https://payhip.com/b/fSx2q).
+    // Hasta publicar: soon: true y sin downloadUrl. AL PUBLICAR: soon: false, downloadUrl (release PreBass1-v1.0.0)
+    // y los botones de main-st-prebass-1.md.
+    'main-st-prebass-1': {
+      name: 'Main St PreBass 1', category: 'fx', shortCode: 'PreBass 1', modelRef: 'Bass preamp in the style of the Darkglass B7K Ultra', tagline: 'Bass Preamp · Overdrive · 4-Band EQ · Cabinet IRs',
+      img: '/MainStPreBass1.png', free: false, price: '$10', cardPrice: '$10 (1 month trial)', soon: true, isNew: true, downloadUrl: '', buyUrl: 'https://payhip.com/b/fSx2q',
+      desc: "A bass preamp and overdrive simulated as a circuit, part by part: a JFET input stage, a CMOS inverter as the distortion and the clean path always running in parallel, with BLEND, so the low end stays solid however hard you drive it. LOW IN and HIGH IN choose what goes into the distortion, from a tight, mid-focused growl to a full-range fuzz; a 4-band EQ with switchable mids shapes the whole sound. With thirteen cabinet impulse responses of our own and a bass tuner.",
+      specs: ["The whole preamp, part by part, solved in real time, not sampled", "J201 JFET input stage and a CD4049UBE CMOS inverter as the distortion", "Clean path always in parallel: BLEND, DRIVE and LEVEL", "LOW IN (2 kHz to 30 Hz) and HIGH IN (500 Hz to 16 kHz): what goes into the distortion", "4-band EQ: BASS, LO MIDS (250 / 500 / 1k), HI MIDS (750 / 1.5k / 3k), TREBLE", "DIST off: a clean preamp and DI", "Cabinet: 13 IRs of our own from three bass rigs, A + B blend, LOW CUT and HIGH CUT", "Bass tuner and your own presets", "POWER switch for 0% CPU; silence costs nothing", "30-day full trial, then $10 one-time"]
+    },
     // 01/11/2026: CS-26, compresor transparente de diseño propio. Gratis, sin clave (TIP JAR en Payhip: 7XO0F).
     // 02/11/2026: 1.0.0 publicado (release CS26-v1.0.0).
     'cs-26': {
@@ -175,4 +185,4 @@ export const PLUGINS = {
 }
 
 // 01/11/2026: el home se divide en amplificadores y pedales (category); el orden vale dentro de cada grupo.
-export const PLUGIN_ORDER = ['main-st-65-blackface-luxe', 'main-st-vv64', 'main-st-pr64', 'main-st-5e3', 'main-st-5f1', 'midnight-rambler', 'cs-26', 'dorado-94', 'ts82', 'photocell-vibe', 'main-st-6v6-trem', 'main-st-63-spring', 'tuner-pedal']
+export const PLUGIN_ORDER = ['main-st-65-blackface-luxe', 'main-st-vv64', 'main-st-pr64', 'main-st-5e3', 'main-st-5f1', 'midnight-rambler', 'main-st-prebass-1', 'cs-26', 'dorado-94', 'ts82', 'photocell-vibe', 'main-st-6v6-trem', 'main-st-63-spring', 'tuner-pedal']
