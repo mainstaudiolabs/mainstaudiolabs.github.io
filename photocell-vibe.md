@@ -64,8 +64,7 @@ Copy the files to the appropriate folder for your operating system:
 | **macOS** | `~/Library/Audio/Plug-Ins/VST3/` | `~/Library/Audio/Plug-Ins/Components/` |
 | **Linux** | `~/.vst3/` | — |
 
-> **Note for macOS users:**  
-> Because this is an independent project distributed without an Apple commercial developer certificate, macOS Gatekeeper may say the plugin is damaged or from an unidentified developer. It is neither: you will find two simple Terminal commands in the included `INSTALL.txt` file to authorize it in seconds.
+<MacInstall file="MainStPhotocellVibe" name="Photocell Vibe" />
 
 Once copied, run a plugin rescan in your DAW. You will find it listed as **Photocell Vibe** by Main St Audio Labs.
 

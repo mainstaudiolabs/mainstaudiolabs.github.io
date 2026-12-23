@@ -64,8 +64,7 @@ Installation is straightforward and requires no complex installers. Simply copy 
 | **macOS** | `~/Library/Audio/Plug-Ins/VST3/` | `~/Library/Audio/Plug-Ins/Components/` | `/Applications/` |
 | **Linux** | `~/.vst3/` | — | Any folder of your choice |
 
-> **Note for macOS users:**  
-> Because this is a free, independent project distributed without an Apple commercial developer certificate, macOS Gatekeeper may display a security notice when launching it for the first time. The plugin is completely safe; you will find a simple one-line Terminal command in the included `INSTALL.txt` file to authorize it in seconds.
+<MacInstall file="MainSt5F1" name="Main St 5F1" app />
 
 Once copied, run a plugin rescan in your DAW. You will find it listed as **Main St 5F1**, available as VST3 and —on macOS— also as Audio Unit (AU), compatible with Logic Pro and GarageBand.
 

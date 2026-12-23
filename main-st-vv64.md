@@ -68,8 +68,7 @@ There is no installer. Copy the files to the folder for your operating system:
 | **macOS** | `~/Library/Audio/Plug-Ins/VST3/` | `~/Library/Audio/Plug-Ins/Components/` | `/Applications/` |
 | **Linux** | `~/.vst3/` | — | Any folder of your choice |
 
-> **Note for macOS users:**  
-> The plugin is not signed with a paid Apple developer certificate, so macOS Gatekeeper may show a security warning the first time it loads. The plugin is safe. The included `INSTALL.txt` has three lines to copy and paste into Terminal that authorize it in seconds.
+<MacInstall file="MainStVV64" name="Main St '64 V-Verb" app />
 
 Once the files are copied, rescan plugins in your DAW. The plugin appears as **Main St '64 V-Verb**: VST3 on all systems, and also Audio Unit (AU) on macOS for Logic Pro and GarageBand.
 

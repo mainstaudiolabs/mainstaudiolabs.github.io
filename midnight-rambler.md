@@ -30,7 +30,8 @@ This manual provides a detailed description of the usage, design philosophy, and
 * **INFO panel** with the version, the session's sample rate and buffer size, and the content credits.
 * **Lighter on CPU than 1.1.0**, despite the extra channel: the impulse responses were trimmed to where their energy actually ends.
 * Projects saved with 1.1.0 are migrated automatically — what you left on EDGE opens on EDGE.
-* **On macOS**, the first time: right-click the plugin and choose *Open*. It isn't signed with Apple — this is free software and signing carries an annual fee that we'd rather not pass on to anyone.
+* **On macOS**, the first time: it isn't registered with Apple, so your Mac needs one line in Terminal. See [macOS: one step before the first use](#mac-install).
+
 ## 1. The Tweed 5E3 Soul: A Studio Legend
 
 The **Fender Tweed Deluxe 5E3** (1950s) is widely regarded by producers and guitarists as the ultimate studio recording amplifier in rock history. Its simple 6V6 tube circuit delivers an unmistakable organic compression, warm harmonics, and touch-sensitive response that larger stadium amps cannot replicate.
@@ -115,9 +116,13 @@ Many guitarists experience a sweeter, more fluid tone at 256 samples. This is du
 **Midnight Rambler is 100% self-contained.** It does not require loading external models, XML configs, or IR wav files separately:
 * All neural amplifier models and cabinet profiles are **embedded internally as binary resources** inside the plugin binary.
 * **Windows**: Simply copy the `.vst3` file to your plugin folder (typically `C:\Program Files\Common Files\VST3\`) or run the `.exe` standalone app.
-* **macOS**: Copy the `.vst3` or `.component` (AU) to your plugin folder (typically `/Library/Audio/Plug-Ins/VST3/` or `/Library/Audio/Plug-Ins/Components/`) or run the `.app` standalone app.
+* **macOS**: Copy the `.vst3` or `.component` (AU) to your plugin folder (typically `/Library/Audio/Plug-Ins/VST3/` or `/Library/Audio/Plug-Ins/Components/`), then follow the step below.
 * **Linux**: Copy the `.vst3` file to your plugin folder (typically `~/.vst3/` or `/usr/lib/vst3/`) or run the standalone binary.
 * **Direct Download**: Get the latest multi-platform bundle from our [GitHub Releases](https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/Midnight-Rambler-v1.2.1).
+
+<div id="mac-install"></div>
+
+<MacInstall file="MidnightRambler" name="Midnight Rambler" />
 
 <div style="margin: 1.25rem 0; text-align: center;">
   <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/Midnight-Rambler-v1.2.1" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Midnight Rambler v1.2.1 (FREE) ⬇️</a>
@@ -132,10 +137,8 @@ Many guitarists experience a sweeter, more fluid tone at 256 samples. This is du
 * **CPU Compatibility (AVX2)**: Ensure your processor supports **AVX2** instructions (typically Intel Core 4th Gen / AMD Ryzen or newer). The underlying NAM neural engine requires AVX2 to compute neural networks in real-time on Windows and Linux. If your CPU lacks AVX2, the plugin will not load.
 * **Scan Path**: Verify that your DAW is scanning the folder where you placed the `.vst3` file (e.g. `C:\Program Files\Common Files\VST3\` on Windows).
 
-### ❌ Standalone App shows "Unidentified Developer" warning (macOS)
-* **Explanation**: Because the plugin binaries are built via automated CI and not notarized with a paid Apple Developer Account, macOS may prevent them from launching.
-* **Solution**: Go to **System Settings > Privacy & Security**, scroll down to the Security section, and click **Open Anyway** next to the warning for Midnight Rambler. Alternatively, open Terminal and run:
-  `xattr -cr /path/to/MidnightRambler.app`
+### ❌ macOS says the plugin is damaged, "Not Opened" or can't be verified
+* The plugin is fine: macOS blocks software that isn't registered with Apple. Follow [macOS: one step before the first use](#mac-install).
 
 ### ❌ Crackling, pops, or high latency in Standalone mode
 * **Audio Drivers**: Ensure you are using the native low-latency driver for your audio interface (**ASIO** on Windows, **CoreAudio** on macOS, **JACK** or **ALSA** on Linux).

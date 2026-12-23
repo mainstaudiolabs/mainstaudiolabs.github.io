@@ -61,8 +61,7 @@ Installation is straightforward and requires no complex installers. Simply copy 
 | **macOS** | `~/Library/Audio/Plug-Ins/VST3/` | `~/Library/Audio/Plug-Ins/Components/` | `/Applications/` |
 | **Linux** | `~/.vst3/` | — | Any folder of your choice |
 
-> **Note for macOS users:**  
-> The plugin is distributed without an Apple commercial developer certificate, so macOS Gatekeeper may display a security notice when launching it for the first time. The plugin is safe; the included `INSTALL.txt` has three Terminal lines, ready to copy and paste, that authorize it in seconds.
+<MacInstall file="MainSt5E3" name="Main St 5E3" app />
 
 Once copied, run a plugin rescan in your DAW. You will find it listed as **Main St 5E3**, available as VST3 and —on macOS— also as Audio Unit (AU), compatible with Logic Pro and GarageBand.
 

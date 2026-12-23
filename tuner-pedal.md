@@ -32,7 +32,7 @@ function copyEmail() {
 * **Much lower CPU** while the window is open.
 * **More stable on low notes.** Tested on a 5-string bass down to low B.
 * **Your A4 reference, algorithm and mute are now saved with the project.** They used to reset to 440 Hz and MPM every time — annoying if you tune to 432, or a semitone down to play along with old records.
-* **On macOS**, the first time: right-click the plugin and choose *Open*. It isn't signed with Apple — this is free software and signing carries an annual fee that we'd rather not pass on to anyone.
+* **On macOS**, the first time: it isn't registered with Apple, so your Mac needs one line in Terminal. See [macOS: one step before the first use](#mac-install).
 
 ## 1. 🌟 Engineered for Stage and Studio
 
@@ -142,7 +142,11 @@ For audio engineers and DSP developers, the plugin was developed in **Modern C++
 | **macOS** | VST3, AU (`.component`), Standalone (`.app`) | macOS 10.13+ (Universal: Apple Silicon M1/M2/M3 & Intel) |
 | **Linux** | VST3 (64-bit), Standalone binary | Ubuntu 22.04+ or compatible 64-bit distribution |
 
-* **Installation:** Extract the downloaded archive and place the `.vst3` bundle into your default plugin folder (e.g. `C:\Program Files\Common Files\VST3\` on Windows).
+* **Installation:** Extract the downloaded archive and place the `.vst3` bundle into your default plugin folder (e.g. `C:\Program Files\Common Files\VST3\` on Windows). On macOS: `~/Library/Audio/Plug-Ins/VST3/` for the `.vst3` and `~/Library/Audio/Plug-Ins/Components/` for the `.component` (Logic Pro, GarageBand).
+
+<div id="mac-install"></div>
+
+<MacInstall file="VintageTunerStompbox" name="Vintage Tuner Stompbox" />
 
 <div style="margin: 1.5rem 0; text-align: center;">
   <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/vintage-tuner-v1.1.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download Vintage Tuner Stompbox (FREE) ⬇️</a>
