@@ -176,13 +176,13 @@ The original amp came with a two-button footswitch, and it is on the grille here
 
 ## The Pedalboard
 
-Click the **PEDALS** card on the grille to open the pedalboard: five pedals from the Main St line in front of the amp, always in this order, as on a real board: **CS-26 → Zonk '65 → TS '82 → Dorado '94 → Photocell Vibe → amp**. The guitar comes in on the right and the last cable goes to the amp on the left. The CS-26, TS '82, Dorado '94 and Photocell Vibe are the same circuit models as our free [CS-26](/cs-26), [TS '82](/ts82), [Dorado '94](/dorado-94) and [Photocell Vibe](/photocell-vibe) plugins; the Zonk '65 fuzz comes only with the amp. All of them are included at no extra cost.
+Click the **PEDALS** card on the grille to open the pedalboard: five pedals from the Main St line in front of the amp, always in this order, as on a real board: **CS-26 → Zonk '65 → TS '82 → Dorado '94 → Photocell Vibe → amp**. The guitar comes in on the right and the last cable goes to the amp on the left. They are the same circuit models as our free [CS-26](/cs-26), [Zonk '65](/zonk65), [TS '82](/ts82), [Dorado '94](/dorado-94) and [Photocell Vibe](/photocell-vibe) plugins, included at no extra cost.
 
 - **Step on the switch:** The stomp button (on the TS '82, the whole lower pad) turns a pedal on and off; the LED and the line under the pedal show it (clicking that line works too). A pedal that is off is out of the signal path and uses no CPU. Switching is click-free. The plugin starts with all five off: the amp on its own.
 - **Knobs** go from 0 to 10, as on the pedals; double-click returns a knob to its default. The defaults keep about the same level when you step on a pedal, with a normal single-coil guitar: CS-26 Sustain 5, Attack 5, Blend 10, Ratio 4:1, Bass flat, Volume 7.6; Zonk '65 Fuzz 7, Swell 7.1, Bias 3.5; TS '82 Drive 5, Tone 5, Level 5.5; Dorado '94 Gain 3, Treble 5, Output 1.5 (its unity point is low, as on the original: it has a lot of output); Photocell Vibe Speed 4, Intensity 7, Volume 7.8, Chorus.
 - **CS-26:** RATIO (2:1, 4:1, LIMIT) and BASS (flat or 100 Hz) are the two small switches; the six amber LEDs show the gain reduction (3, 6, 9, 12, 15 and 20 dB).
 - **Zonk '65:** A three-transistor germanium fuzz in the style of a 1965 British design. **FUZZ** sets how hard it clips and **SWELL** its output level.
-- **The Zonk's BIAS:** On the original pedal this is a trimmer inside the box, set once with a screwdriver. It sets the operating point of the last transistor, and it changes the character of the fuzz a lot, so here it is on the front:
+- **The Zonk's BIAS:** On the original pedal this is a fixed resistor inside the box, chosen to suit the transistor. It sets the operating point of the last transistor, and it changes the character of the fuzz a lot, so here it is on the front:
   - **Low (0 to 3):** the long, smooth tail: the notes ring out and fade slowly into the fuzz. The pedal has the most gain at rest, so between notes you hear more hiss.
   - **Around 3.5 (the default):** the balance we found by ear: full sustain, a fat tone and the hiss under control.
   - **High (7 to 10):** a gated, sputtery fuzz: as a note dies away it breaks up and cuts off, the classic "dying battery" sound. There is also less hiss between notes.
@@ -267,7 +267,7 @@ That's the real circuit: the two channels share tube cathodes, so with the vibra
 All three are blackface amps from the mid '60s. The [PR '64](/main-st-pr64) is the small one: a single channel, a 10" speaker and a bias tremolo. The [V-Verb](/main-st-vv64) is the big one: a pair of 6L6GC (about 40 watts) and a 15" speaker, with lots of clean headroom. The Blackface Luxe sits in between: two channels like the V-Verb, but a pair of 6V6GT (about 22 watts) and a 12" speaker, so it breaks up sooner, at a friendlier volume, and it comes with five pedals.
 
 **Can I use the pedals on their own, or in another order?**  
-The order is fixed, as on most boards. If you want them on their own, our free CS-26, TS '82, Dorado '94 and Photocell Vibe plugins are the same circuits.
+The order is fixed, as on most boards. If you want them on their own, our free CS-26, Zonk '65, TS '82, Dorado '94 and Photocell Vibe plugins are the same circuits.
 
 **Can I activate the license before the trial ends?**  
 Yes, at any moment. Once you activate, the trial no longer counts.

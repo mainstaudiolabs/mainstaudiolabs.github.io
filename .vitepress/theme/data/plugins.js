@@ -95,6 +95,14 @@ export const PLUGINS = {
       desc: "A bass preamp and overdrive simulated as a circuit, part by part: a JFET input stage, a CMOS inverter as the distortion and the clean path always running in parallel, with BLEND, so the low end stays solid however hard you drive it. LOW IN and HIGH IN choose what goes into the distortion, from a tight, mid-focused growl to a full-range fuzz; a 4-band EQ with switchable mids shapes the whole sound. With thirteen cabinet impulse responses of our own and a bass tuner.",
       specs: ["The whole preamp, part by part, solved in real time, not sampled", "J201 JFET input stage and a CD4049UBE CMOS inverter as the distortion", "Clean path always in parallel: BLEND, DRIVE and LEVEL", "LOW IN (2 kHz to 30 Hz) and HIGH IN (500 Hz to 16 kHz): what goes into the distortion", "4-band EQ: BASS, LO MIDS (250 / 500 / 1k), HI MIDS (750 / 1.5k / 3k), TREBLE", "DIST off: a clean preamp and DI", "Cabinet: 13 IRs of our own from three bass rigs, A + B blend, LOW CUT and HIGH CUT", "Bass tuner and your own presets", "POWER switch for 0% CPU; silence costs nothing", "30-day full trial, then $10 one-time"]
     },
+    // 24/12/2026: Zonk '65 (John Hornby Skewes Zonk Machine, 1965), el de la pedalera del Blackface Luxe. Gratis, sin clave
+    // (TIP JAR en Payhip: 7XO0F). Release ZonkMachine-v1.0.0.
+    'zonk65': {
+      name: "Zonk '65", category: 'fx', modelRef: '1965 John Hornby Skewes Zonk Machine', tagline: 'Germanium Fuzz · Three Transistors · Bias on the Front',
+      img: '/zonk65.png', free: true, soon: false, isNew: true, downloadUrl: 'https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/ZonkMachine-v1.0.0', tipUrl: 'https://payhip.com/b/7XO0F',
+      desc: "A British germanium fuzz from 1965, rebuilt part by part: three transistors that leak like the real ones, because in this circuit the leakage is what sets the sound. FUZZ goes from gritty to full velcro, SWELL sets the level, and BIAS, a fixed resistor inside the original, is a knob on the front: from a long, singing tail to a gated, dying-battery splutter. The same pedal that comes on the board of the Main St '65 Blackface Luxe, now on its own and free.",
+      specs: ["The whole circuit, part by part, solved in real time, not sampled", "Three germanium transistors, with the leakage currents that bias them", "SWELL and FUZZ, with the taper of the original pots", "BIAS on the front: long tail, balanced or gated", "Runs at up to 384 kHz inside, to keep aliasing down", "True bypass, linked to your DAW's bypass", "Input calibrated to the voltage of a real guitar", "No CPU when it's off; silence costs nothing", "Free and complete: no key, no time limit"]
+    },
     // 01/11/2026: CS-26, compresor transparente de diseño propio. Gratis, sin clave (TIP JAR en Payhip: 7XO0F).
     // 02/11/2026: 1.0.0 publicado (release CS26-v1.0.0).
     'cs-26': {
@@ -189,4 +197,4 @@ export const PLUGINS = {
 }
 
 // 01/11/2026: el home se divide en amplificadores y pedales (category); el orden vale dentro de cada grupo.
-export const PLUGIN_ORDER = ['main-st-65-blackface-luxe', 'main-st-vv64', 'main-st-pr64', 'main-st-5e3', 'main-st-5f1', 'midnight-rambler', 'main-st-prebass-1', 'cs-26', 'dorado-94', 'ts82', 'photocell-vibe', 'main-st-6v6-trem', 'main-st-63-spring', 'tuner-pedal']
+export const PLUGIN_ORDER = ['main-st-65-blackface-luxe', 'main-st-vv64', 'main-st-pr64', 'main-st-5e3', 'main-st-5f1', 'midnight-rambler', 'main-st-prebass-1', 'zonk65', 'cs-26', 'dorado-94', 'ts82', 'photocell-vibe', 'main-st-6v6-trem', 'main-st-63-spring', 'tuner-pedal']
