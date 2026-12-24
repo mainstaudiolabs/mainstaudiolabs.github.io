@@ -13,6 +13,13 @@ export default defineConfig({
   head: [
     ['meta', { name: 'color-scheme', content: 'light dark' }]
   ],
+  // 24/12/2026: direccion canonica (sin .html). GitHub Pages sirve cada pagina en /x y en /x.html, y Google las tomaba
+  // como duplicadas. Es la misma forma que usan el sitemap y los enlaces del sitio.
+  transformHead: ({ pageData }) => {
+    if (pageData.isNotFound || pageData.relativePath === '404.md') return []
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [['link', { rel: 'canonical', href: 'https://mainstaudiolabs.github.io/' + path }]]
+  },
 
   themeConfig: {
     aside: false,
