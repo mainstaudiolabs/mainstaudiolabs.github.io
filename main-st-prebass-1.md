@@ -5,9 +5,7 @@ description: "Main St PreBass 1 is a bass preamp and overdrive plugin simulated 
 
 <!-- 20/12/2026: página de PreBass 1 (preamp de bajo, topología del B7K Ultra). Licencia en Payhip, US$ 10 (https://payhip.com/b/fSx2q).
      Los nombres de marcas solo como descripción, con el aviso.
-     AL PUBLICAR (release PreBass1-v1.0.0):
-       - en .vitepress/theme/data/plugins.js: soon: false y downloadUrl;
-       - acá abajo: sacar los comentarios de los dos bloques de botones. -->
+     24/12/2026: 1.0.0 publicado (release PreBass1-v_1.0.0, con guion bajo). -->
 
 <script setup>
 import { ref } from 'vue'
@@ -25,12 +23,10 @@ function copyEmail() {
 
 This manual describes how to use **Main St PreBass 1**, what each control does and how it is built.
 
-<!-- AL PUBLICAR: sacar este comentario
 <div style="margin: 1.25rem 0 1.75rem; text-align: center; display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap;">
-  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/PreBass1-v1.0.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download PreBass 1 v1.0.0 (30-day trial) ⬇️</a>
+  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/PreBass1-v_1.0.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download PreBass 1 v1.0.0 (30-day trial) ⬇️</a>
   <a href="https://payhip.com/b/fSx2q" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Buy license · $10</a>
 </div>
--->
 
 ---
 
@@ -73,8 +69,7 @@ There is no installer. Copy the files to the folder for your operating system:
 | **macOS** | `~/Library/Audio/Plug-Ins/VST3/` | `~/Library/Audio/Plug-Ins/Components/` | `/Applications/` |
 | **Linux** | `~/.vst3/` | — | Any folder of your choice |
 
-> **Note for macOS users:**  
-> Because this is an independent project distributed without an Apple commercial developer certificate, macOS Gatekeeper may say the plugin is damaged or from an unidentified developer. It is neither: you will find three simple Terminal commands in the included `INSTALL.txt` file to authorize it in seconds.
+<MacInstall file="MainStPreBass1" name="Main St PreBass 1" app />
 
 Once copied, run a plugin rescan in your DAW. You will find it listed as **Main St PreBass 1** by Main St Audio Labs.
 
@@ -242,12 +237,10 @@ It comes with **Default**, and you can save as many of your own as you want.
 
 *Inspired by the circuit of the Darkglass Microtubes B7K Ultra. All product names, trademarks, and registered trademarks mentioned (including Darkglass, Microtubes and B7K, and the microphone model names such as SM57, Beta52 or U87) are property of their respective owners and are referenced solely for descriptive identification of the modeled equipment. Main St Audio Labs is an independent developer and has no affiliation, endorsement, or commercial sponsorship from these companies.*
 
-<!-- AL PUBLICAR: sacar este comentario
 <div style="margin: 1.75rem 0; text-align: center; display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap;">
-  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/PreBass1-v1.0.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download PreBass 1 v1.0.0 (30-day trial) ⬇️</a>
+  <a href="https://github.com/mainstaudiolabs/mainstaudiolabs.github.io/releases/tag/PreBass1-v_1.0.0" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Download PreBass 1 v1.0.0 (30-day trial) ⬇️</a>
   <a href="https://payhip.com/b/fSx2q" target="_blank" class="rock-btn rock-btn-primary" style="display: inline-flex; align-items: center; justify-content: center; min-width: 250px; padding: 0.65rem 1.6rem; text-decoration: none; font-size: 1rem;">Buy license · $10</a>
 </div>
--->
 
 If you record something with PreBass 1, we want to hear it. Copy our email to send us the link:
 
